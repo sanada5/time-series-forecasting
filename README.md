@@ -1,4 +1,4 @@
-The folders contain the scripts used in the thesis. They are organized as follows:
+The folders contain the scripts used in the thesis (see file Master_thesis_SfS.pdf). They are organized as follows:
 
 - **config**: Contains parameter configurations for both synthetic time series data and deep learning models (from hyperparameter tuning)
 
